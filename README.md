@@ -2,16 +2,24 @@
   <img src="./gemini-svg.svg" alt="BLINKING BIT Cyberpunk Header" width="100%" />
 </p>
 
-### Hi there 👋
-* 👂 My name is **Zakaria**
-* 👩 Pronouns: **he/him**
-* 🔭 I’m currently working on **custom OS kernels & desktop UIs (`retro_os` / `rampline` in C & Assembly), lightweight Rust desktop apps (`egui` / `ureq`), and 32 KB-budget ESP32 web/GraphQL tooling**
-* 🌱 I’m currently learning **low-level systems & virtualization, x86-64/ARM64 emulation, and custom compiler/interpreter design**
-* 🤝 I’m looking to collaborate on **minimalist systems tools, open-source low-RAM utilities, and creative game/minigame builds**
-* 🤔 I’m looking for help with **debugging bare-metal/memory constraints and squeezing big features into tight hardware budgets**
-* 💬 Ask me about **Rust binary size optimization, `0xB8000` / low-level tinkering, Minecraft command blocks/Blockbench, or running heavy workloads on legacy gear**
-* 📫 How to reach me: **GitHub (`twinsmaroc-design` / `lsnnmp-byte`) or my `.dev` email**
-* ❤️ I love **zero-bloat software, pushing constrained hardware past its limits, and hopping onto EU Central lobbies**
+ ⬡ 𝐁𝐋𝐈𝐍𝐊𝐈𝐍𝐆 𝐁𝐈𝐓 // 𝚂𝚈𝚂.𝙿𝚁𝙾𝙵𝙸𝙻𝙴 ⬡
+
+
+╔══════════════════════════════════════════════════════════════════════╗
+║  [SYS::ONLINE]  ADDR: 0xB8000   ARCH: x86-64 / ESP32 / RUST-NO-STD   ║
+╚══════════════════════════════════════════════════════════════════════╝
+▸ 𝙸𝙳 : 𝚉𝚊𝚔𝚊𝚛𝚒𝚊
+▸ 𝙿𝚁𝙾𝙽𝙾𝚄𝙽𝚂 : 𝚑𝚎/𝚑𝚒𝚖
+▸ 𝙰𝙲𝚃𝙸𝚅𝙴 𝙱𝚄𝙸𝙻𝙳𝚂 : 𝚌𝚞𝚜𝚝𝚘𝚖 𝙾𝚂 𝚔𝚎𝚛𝚗𝚎𝚕𝚜 & 𝚍𝚎𝚜𝚔𝚝𝚘𝚙 𝚄𝙸𝚜 (𝚛𝚎𝚝𝚛𝚘_𝚘𝚜 / 𝚛𝚊𝚖𝚙𝚕𝚒𝚗𝚎 𝚒𝚗 𝙲 & 𝙰𝚜𝚜𝚎𝚖𝚋𝚕𝚢), 𝚕𝚒𝚐𝚑𝚝𝚠𝚎𝚒𝚐𝚑𝚝 𝚁𝚞𝚜𝚝 𝚍𝚎𝚜𝚔𝚝𝚘𝚙 𝚊𝚙𝚙𝚜 (𝚎𝚐𝚞𝚒 / 𝚞𝚛𝚎𝚚), 𝚊𝚗𝚍 𝟹𝟸 𝙺𝙱-𝚋𝚞𝚍𝚐𝚎𝚝 𝙴𝚂𝙿𝟹𝟸 𝚠𝚎𝚋/𝙶𝚛𝚊𝚙𝚑𝚀𝙻 𝚝𝚘𝚘𝚕𝚒𝚗𝚐
+▸ 𝚂𝚃𝚄𝙳𝚈 𝙻𝙾𝙶 : 𝚕𝚘𝚠-𝚕𝚎𝚟𝚎𝚕 𝚜𝚢𝚜𝚝𝚎𝚖𝚜 & 𝚟𝚒𝚛𝚝𝚞𝚊𝚕𝚒𝚣𝚊𝚝𝚒𝚘𝚗, 𝚡𝟾𝟼-𝟼𝟺/𝙰𝚁𝙼𝟼𝟺 𝚎𝚖𝚞𝚕𝚊𝚝𝚒𝚘𝚗, 𝚊𝚗𝚍 𝚌𝚞𝚜𝚝𝚘𝚖 𝚌𝚘𝚖𝚙𝚒𝚕𝚎𝚛/𝚒𝚗𝚝𝚎𝚛𝚙𝚛𝚎𝚝𝚎𝚛 𝚍𝚎𝚜𝚒𝚐𝚗
+▸ 𝙲𝙾-𝙾𝙿 / 𝙲𝙾𝙻𝙻𝙰𝙱 : 𝚖𝚒𝚗𝚒𝚖𝚊𝚕𝚒𝚜𝚝 𝚜𝚢𝚜𝚝𝚎𝚖𝚜 𝚝𝚘𝚘𝚕𝚜, 𝚘𝚙𝚎𝚗-𝚜𝚘𝚞𝚛𝚌𝚎 𝚕𝚘𝚠-𝚁𝙰𝙼 𝚞𝚝𝚒𝚕𝚒𝚝𝚒𝚎𝚜, 𝚊𝚗𝚍 𝚌𝚛𝚎𝚊𝚝𝚒𝚟𝚎 𝚐𝚊𝚖𝚎/𝚖𝚒𝚗𝚒𝚐𝚊𝚖𝚎 𝚋𝚞𝚒𝚕𝚍𝚜
+▸ 𝙳𝙴𝙱𝚄𝙶 𝚀𝚄𝙴𝚄𝙴 : 𝚍𝚎𝚋𝚞𝚐𝚐𝚒𝚗𝚐 𝚋𝚊𝚛𝚎-𝚖𝚎𝚝𝚊𝚕/𝚖𝚎𝚖𝚘𝚛𝚢 𝚌𝚘𝚗𝚜𝚝𝚛𝚊𝚒𝚗𝚝𝚜 𝚊𝚗𝚍 𝚜𝚚𝚞𝚎𝚎𝚣𝚒𝚗𝚐 𝚋𝚒𝚐 𝚏𝚎𝚊𝚝𝚞𝚛𝚎𝚜 𝚒𝚗𝚝𝚘 𝚝𝚒𝚐𝚑𝚝 𝚑𝚊𝚛𝚍𝚠𝚊𝚛𝚎 𝚋𝚞𝚍𝚐𝚎𝚝𝚜
+▸ 𝙰𝚂𝙺 𝙼𝙴 : 𝚁𝚞𝚜𝚝 𝚋𝚒𝚗𝚊𝚛𝚢 𝚜𝚒𝚣𝚎 𝚘𝚙𝚝𝚒𝚖𝚒𝚣𝚊𝚝𝚒𝚘𝚗, 0xB8000 / 𝚕𝚘𝚠-𝚕𝚎𝚟𝚎𝚕 𝚝𝚒𝚗𝚔𝚎𝚛𝚒𝚗𝚐, 𝙼𝚒𝚗𝚎𝚌𝚛𝚊𝚏𝚝 𝚌𝚘𝚖𝚖𝚊𝚗𝚍 𝚋𝚕𝚘𝚌𝚔𝚜/𝙱𝚕𝚘𝚌𝚔𝚋𝚎𝚗𝚌𝚑, 𝚘𝚛 𝚛𝚞𝚗𝚗𝚒𝚗𝚐 𝚑𝚎𝚊𝚟𝚢 𝚠𝚘𝚛𝚔𝚕𝚘𝚊𝚍𝚜 𝚘𝚗 𝚕𝚎𝚐𝚊𝚌𝚢 𝚐𝚎𝚊𝚛
+▸ 𝚄𝙿𝙻𝙸𝙽𝙺 : 𝙶𝚒𝚝𝙷𝚞𝚋 (𝚝𝚠𝚒𝚗𝚜𝚖𝚊𝚛𝚘𝚌-𝚍𝚎𝚜𝚒𝚐𝚗 / 𝚕𝚜𝚗𝚗𝚖𝚙-𝚋𝚢𝚝𝚎) 𝚘𝚛 𝚖𝚢 .𝚍𝚎𝚟 𝚎𝚖𝚊𝚒𝚕
+▸ 𝙲𝙾𝚁𝙴 𝙳𝚁𝙸𝚅𝙴𝚂 : 𝚣𝚎𝚛𝚘-𝚋𝚕𝚘𝚊𝚝 𝚜𝚘𝚏𝚝𝚠𝚊𝚛𝚎, 𝚙𝚞𝚜𝚑𝚒𝚗𝚐 𝚌𝚘𝚗𝚜𝚝𝚛𝚊𝚒𝚗𝚎𝚍 𝚑𝚊𝚛𝚍𝚠𝚊𝚛𝚎 𝚙𝚊𝚜𝚝 𝚒𝚝𝚜 𝚕𝚒𝚖𝚒𝚝𝚜, 𝚊𝚗𝚍 𝚑𝚘𝚙𝚙𝚒𝚗𝚐 𝚘𝚗𝚝𝚘 𝙴𝚄 𝙲𝚎𝚗𝚝𝚛𝚊𝚕 𝚕𝚘𝚋𝚋𝚒𝚎𝚜
+
+╚══════════════════════════════════════════════════════════════════════╝
+  ◈  ZERO-BLOAT // BARE-METAL // EU-CENTRAL  ◈
 
 <p align="center">
   <img src="./gemini-svg (1).svg" alt="Cyberpunk Footer Divider" width="100%" />
