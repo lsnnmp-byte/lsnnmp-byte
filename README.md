@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./cyber-banner.svg" alt="BLINKING BIT Cyberpunk Header" width="100%" />
+</p>
+
 ### Hi there 👋
 * 👂 My name is **Zakaria**
 * 👩 Pronouns: **he/him**
@@ -9,4 +13,6 @@
 * 📫 How to reach me: **GitHub (`twinsmaroc-design` / `lsnnmp-byte`) or my `.dev` email**
 * ❤️ I love **zero-bloat software, pushing constrained hardware past its limits, and hopping onto EU Central lobbies**
 
-![Blinking Bit Footer](https://capsule-render.vercel.app/api?type=rect&height=225&color=timeGradient&section=footer&reversal=true&text=BLINKING+BIT&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descSize=20&descAlign=43&descAlignY=60)
+<p align="center">
+  <img src="./cyber-divider.svg" alt="Cyberpunk Footer Divider" width="100%" />
+</p>
