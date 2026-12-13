@@ -1,0 +1,16 @@
+<svg width="900" height="55" viewBox="0 0 900 55" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="glow" x="-10%" y="-20%" width="120%" height="140%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+  <polyline points="10,15 35,40 280,40 300,25 600,25 620,40 865,40 890,15" stroke="#a855f7" stroke-width="2.5" filter="url(#glow)" />
+  <rect x="330" y="34" width="240" height="5" fill="#7c3aed" />
+  <text x="450" y="16" text-anchor="middle" fill="#c084fc" font-family="monospace" font-size="11" letter-spacing="3">
+    EOF // END_OF_TRANSMISSION
+  </text>
+</svg>
