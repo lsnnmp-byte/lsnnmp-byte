@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./cyber-banner.svg" alt="BLINKING BIT Cyberpunk Header" width="100%" />
+  <img src="./gemini-svg.svg" alt="BLINKING BIT Cyberpunk Header" width="100%" />
 </p>
 
 ### Hi there 👋
@@ -14,5 +14,5 @@
 * ❤️ I love **zero-bloat software, pushing constrained hardware past its limits, and hopping onto EU Central lobbies**
 
 <p align="center">
-  <img src="./cyber-divider.svg" alt="Cyberpunk Footer Divider" width="100%" />
+  <img src="./gemini-svg (1).svg" alt="Cyberpunk Footer Divider" width="100%" />
 </p>
